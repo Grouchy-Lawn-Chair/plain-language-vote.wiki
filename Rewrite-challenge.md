@@ -1,10 +1,11 @@
 # Rewrite challenge -  Decode the Bureaucratic Babble: Plain Language Challenge
 Below are examples of real (or very realistic) government writing that’s hard to understand. Your challenge is to rewrite each one in clear, plain language.
 ## ✍️ Instructions:
-	•	Work solo or in teams.
-	•	Keep your rewrites short and direct.
-	•	Use common words.
-	•	Aim for something you’d actually say to a friend or neighbor.
+* Work solo or in teams.
+* Keep your rewrites short and direct.
+* Use common words.
+* Aim for something you’d actually say to a friend or neighbor.
+* **Use your toolkit**
 
 ## 1. Bureaucratic Version:
 “Your eligibility for services shall be predicated upon the timely submission of verification documentation corroborating your stated income and household composition, in accordance with Title 22, Division 3, Section 50163(b)(1) of the California Code of Regulations.”
